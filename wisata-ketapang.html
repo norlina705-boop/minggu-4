@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jelajahi pantai, pulau, sungai, dan budaya Kabupaten Ketapang, Kalimantan Barat.">
+  <title>Jelajah Ketapang — Alam & Budaya Kalbar</title>
+  <style>
+    :root {
+      --green: #173f35;
+      --green-light: #245b4b;
+      --cream: #f7f4ec;
+      --orange: #e89a55;
+      --ink: #18312b;
+      --muted: #66756e;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: var(--cream); }
+    a { color: inherit; }
+    .wrap { width: min(1120px, 90%); margin: auto; }
+    header { position: absolute; top: 0; left: 0; width: 100%; z-index: 2; color: white; }
+    nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-size: 1.15rem; font-weight: 800; letter-spacing: .02em; text-decoration: none; }
+    .brand span { color: var(--orange); }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a { color: white; text-decoration: none; font-size: .94rem; }
+    .nav-links a:hover { color: #ffd3a2; }
+    .nav-cta { border: 1px solid #ffffff99; border-radius: 99px; padding: 11px 17px; }
+    .hero { min-height: 690px; display: grid; align-items: center; color: white; background: linear-gradient(90deg, #102a25dd 0%, #102a2577 52%, #102a2530 100%), url('https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=2000&q=85') center/cover; }
+    .hero-copy { max-width: 690px; padding: 130px 0 95px; }
+    .eyebrow { color: #ffd1a0; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(3rem, 7vw, 5.6rem); line-height: .99; margin: 20px 0; letter-spacing: -.045em; }
+    .hero p { max-width: 570px; font-size: 1.08rem; line-height: 1.75; color: #f3f4ed; }
+    .button { display: inline-block; margin-top: 19px; padding: 14px 21px; border-radius: 99px; background: var(--orange); color: #212b24; text-decoration: none; font-weight: 800; }
+    .button:hover { background: #f3b474; transform: translateY(-2px); }
+    section { padding: 86px 0; }
+    .intro { display: flex; justify-content: space-between; gap: 40px; align-items: end; margin-bottom: 30px; }
+    .intro h2, .about h2 { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.2rem, 4.5vw, 3.5rem); line-height: 1.05; margin: 10px 0 0; letter-spacing: -.03em; }
+    .intro p { color: var(--muted); line-height: 1.7; max-width: 460px; margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { background: white; overflow: hidden; border-radius: 18px; box-shadow: 0 12px 36px #173f350d; transition: transform .2s ease, box-shadow .2s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 18px 38px #173f3518; }
+    .card img { width: 100%; height: 225px; object-fit: cover; display: block; }
+    .card-content { padding: 21px; }
+    .tag { font-size: .75rem; font-weight: 800; color: var(--green-light); text-transform: uppercase; letter-spacing: .1em; }
+    .card h3 { font-family: Georgia, 'Times New Roman', serif; font-size: 1.5rem; margin: 9px 0; }
+    .card p { line-height: 1.65; color: var(--muted); margin: 0; }
+    .about { background: var(--green); color: white; }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .about p { color: #d6e2dc; line-height: 1.8; }
+    .about img { width: 100%; height: 360px; object-fit: cover; border-radius: 22px; }
+    .contact { text-align: center; }
+    .contact p { max-width: 600px; margin: 15px auto; color: var(--muted); line-height: 1.7; }
+    .contact .button { color: #212b24; }
+    footer { padding: 25px 0; background: #102f28; color: #d6e2dc; font-size: .9rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .nav-links { gap: 14px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero { min-height: 620px; }
+      .intro { display: block; }
+      .intro p { margin-top: 16px; }
+      .cards { grid-template-columns: 1fr; }
+      .card img { height: 250px; }
+      .about-grid { grid-template-columns: 1fr; gap: 28px; }
+      .about img { height: 270px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Navigasi utama">
+      <a class="brand" href="#beranda">JELAJAH<span>.</span>KETAPANG</a>
+      <div class="nav-links">
+        <a href="#destinasi">Destinasi</a>
+        <a href="#tentang">Tentang</a>
+        <a class="nav-cta" href="#kontak">Rencanakan perjalanan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="wrap hero-copy">
+        <div class="eyebrow">Kalimantan Barat · Indonesia</div>
+        <h1>Ketapang,<br>alam yang memanggil.</h1>
+        <p>Dari garis pantai dan pulau tropis hingga aliran Sungai Pawan dan jejak Kerajaan Matan, temukan cerita perjalananmu di Ketapang.</p>
+        <a class="button" href="#destinasi">Jelajahi destinasi <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section id="destinasi">
+      <div class="wrap">
+        <div class="intro">
+          <div><div class="eyebrow" style="color:#527566">Pilihan perjalanan</div><h2>Mulai dari sini</h2></div>
+          <p>Beberapa ide untuk mengenal pesona Ketapang. Pastikan mengecek akses, cuaca, dan informasi setempat sebelum berangkat.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80" alt="Laut dan pantai tropis">
+            <div class="card-content"><div class="tag">Wisata bahari</div><h3>Pulau Sawi</h3><p>Jadikan pulau dan suasana pesisir sebagai inspirasi untuk petualangan bahari di Ketapang.</p></div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Pantai berpasir saat matahari terbenam">
+            <div class="card-content"><div class="tag">Pantai · Benua Kayong</div><h3>Tanjung Belandang</h3><p>Destinasi pantai untuk menikmati udara pesisir dan suasana senja bersama keluarga.</p></div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=80" alt="Aliran sungai yang tenang">
+            <div class="card-content"><div class="tag">Kota Ketapang</div><h3>Sungai Pawan</h3><p>Kenali kehidupan kota dari tepian sungai yang menjadi bagian penting dari Ketapang.</p></div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80" alt="Hutan tropis yang hijau">
+            <div class="card-content"><div class="tag">Wisata alam</div><h3>Siling Beroban</h3><p>Masukkan air terjun ini ke daftar ide untuk menjelajahi alam Ketapang.</p></div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="Bangunan bersejarah">
+            <div class="card-content"><div class="tag">Sejarah & budaya</div><h3>Keraton Matan</h3><p>Luangkan waktu untuk mengenal kisah sejarah dan warisan budaya lokal.</p></div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=900&q=80" alt="Pepohonan di kawasan hutan">
+            <div class="card-content"><div class="tag">Jelajah alam</div><h3>Bukit Batu Daya</h3><p>Pemandangan alam dan bentang perbukitan untuk inspirasi perjalanan yang berbeda.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="tentang">
+      <div class="wrap about-grid">
+        <div><div class="eyebrow">Cerita dari Ketapang</div><h2>Perjalanan yang dekat dengan alam dan budaya.</h2><p>Website ini adalah contoh awal untuk mengenalkan destinasi di Kabupaten Ketapang, Kalimantan Barat. Tambahkan foto milik sendiri, rute, biaya, dan kontak pengelola agar informasinya siap dipakai pengunjung.</p></div>
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85" alt="Pemandangan alam hijau di tepi air">
+      </div>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div class="wrap"><div class="eyebrow" style="color:#527566">Siap berangkat?</div><h2 class="intro h2" style="display:block;margin:12px 0;font-family:Georgia,serif;font-size:clamp(2rem,4vw,3rem)">Rencanakan perjalananmu</h2><p>Hubungi pemandu atau pengelola destinasi setempat untuk informasi terbaru tentang transportasi, jadwal, dan kondisi lokasi.</p><a class="button" href="https://e-ktg.ketapangkab.go.id/" target="_blank" rel="noopener">Lihat panduan wisata Ketapang ↗</a></div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span>© 2026 Jelajah Ketapang</span><span>Dibuat sebagai latihan HTML & CSS pemula.</span></div></footer>
+</body>
+</html>
+

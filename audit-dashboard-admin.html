@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Challenge — Audit Dashboard Admin</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#586579; --line:#dbe3ed; --blue:#2563eb; --pale:#f4f7fb; }
+    * { box-sizing:border-box }
+    body { margin:0; background:#eaf0f7; color:var(--ink); font:16px/1.6 Arial,sans-serif }
+    main { max-width:940px; margin:32px auto; padding:42px; background:white; border-radius:18px; box-shadow:0 12px 40px #17203318 }
+    .eyebrow { color:var(--blue); font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase }
+    h1 { margin:6px 0 4px; font-size:34px; line-height:1.2 }
+    h2 { margin:30px 0 10px; font-size:21px }
+    p { margin:8px 0; color:var(--muted) }
+    .meta { margin:0 0 22px; font-size:14px }
+    figure { margin:22px 0 8px; padding:12px; border:1px solid var(--line); border-radius:12px; background:var(--pale) }
+    figure img { display:block; width:100%; height:auto; border-radius:7px }
+    figcaption { padding:9px 4px 2px; color:var(--muted); font-size:12px }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:14px 0 }
+    .card { padding:16px; border:1px solid var(--line); border-radius:12px; background:#fff }
+    .card strong { display:block; margin-bottom:5px; color:var(--ink) }
+    .pill { display:inline-block; padding:3px 10px; border-radius:999px; background:#e8f1ff; color:#1d4ed8; font-weight:700; font-size:13px }
+    .note { padding:13px 16px; border-left:4px solid var(--blue); background:var(--pale); color:var(--muted) }
+    a { color:#1d4ed8; overflow-wrap:anywhere }
+    footer { margin-top:28px; border-top:1px solid var(--line); padding-top:14px; color:var(--muted); font-size:12px }
+    @media(max-width:680px) { main { margin:0; padding:24px 18px; border-radius:0 } h1{font-size:28px}.grid{grid-template-columns:1fr} }
+    @media print { body{background:white} main{margin:0 auto;box-shadow:none} }
+  </style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Mini Challenge · Audit UI</div>
+  <h1>Audit Dashboard Admin</h1>
+  <p class="meta">Objek audit: <strong>AdminLTE 2 — halaman Dashboard demo</strong></p>
+  <p>AdminLTE adalah template dashboard admin. Saya mengamati halaman demo publiknya dan mencatat bagaimana navigasi, ringkasan metrik, dan label status disusun.</p>
+
+  <figure>
+    <img src="https://raw.githubusercontent.com/r4nd1/template-cpanel-admin-lte/master/demo-img/admin_template_lte.PNG" alt="Tangkapan layar demo dashboard AdminLTE dengan sidebar kiri dan empat kartu ringkasan metrik">
+    <figcaption>Gambar 1. Screenshot referensi dashboard AdminLTE. Sumber gambar: repositori GitHub r4nd1/template-cpanel-admin-lte; halaman demo resmi: <a href="https://adminlte.io/themes/AdminLTE/">adminlte.io/themes/AdminLTE</a>. Contoh ini adalah demo template, bukan dashboard akun pribadi.</figcaption>
+  </figure>
+
+  <h2>Temuan audit</h2>
+  <div class="grid">
+    <section class="card"><strong>Posisi sidebar</strong><p>Sidebar navigasi berada di sisi kiri, dengan menu seperti Dashboard, Layout Options, Widgets, Charts, UI Elements, Forms, dan Tables. Konten utama tampil di sebelah kanan.</p></section>
+    <section class="card"><strong>Stats card</strong><p>Empat kartu ringkasan diletakkan di bagian atas konten: <b>150 New Orders</b>, <b>53% Bounce Rate</b>, <b>44 User Registrations</b>, dan <b>65 Unique Visitors</b>.</p></section>
+    <section class="card"><strong>Penanda status</strong><p>Template memakai aksen warna untuk membedakan kartu metrik dan label navigasi. Area “LABELS” pada sidebar menampilkan kategori <span class="pill">Important</span>, <span class="pill">Warning</span>, dan <span class="pill">Information</span>. Warna membantu pemindaian, tetapi teks label tetap penting agar maknanya jelas.</p></section>
+  </div>
+
+  <h2>Kesimpulan singkat</h2>
+  <p>Susunan ini memisahkan navigasi tetap di kiri dari informasi kerja di area utama. Stats card memberi ringkasan cepat sebelum pengguna membaca grafik atau panel lain. Label status memakai nama kategori dan aksen warna agar item penting lebih mudah dikenali.</p>
+  <p class="note"><strong>Catatan:</strong> Angka pada demo adalah konten contoh dari template, bukan data operasional bisnis nyata.</p>
+
+  <h2>Sumber</h2>
+  <ul>
+    <li><a href="https://adminlte.io/themes/AdminLTE/">AdminLTE 2 — Dashboard demo</a></li>
+    <li><a href="https://adminlte.io/themes/AdminLTE/documentation/">AdminLTE 2 — Dokumentasi komponen</a></li>
+    <li><a href="https://raw.githubusercontent.com/r4nd1/template-cpanel-admin-lte/master/demo-img/admin_template_lte.PNG">Screenshot referensi di GitHub</a></li>
+  </ul>
+  <footer>Disiapkan sebagai laporan mini challenge. Sebelum dibagikan ke grup kelas, tambahkan nama dan kelas pada salinanmu bila diperlukan.</footer>
+</main>
+</body>
+</html>
